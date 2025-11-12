@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Animasi transformasi burger menjadi X */
+        #menu-btn.open span:nth-child(1) {
+        transform: rotate(45deg) translateY(8px);
+        }
+        #menu-btn.open span:nth-child(2) {
+        opacity: 0;
+        }
+        #menu-btn.open span:nth-child(3) {
+        transform: rotate(-45deg) translateY(-8px);
+        }
+    </style>
+</head>
+<!-- 
+color pallete:
+#050C9C
+#3572EF
+#3ABEF9
+#A7E6FF
+-->
+<body class="bg-white">
+    <nav class="max-w-7xl mx-5 md:mx-auto my-5 px-5 py-3 flex items-center justify-between text-center rounded-lg bg-[#3572EF] relative">
+        <!-- Logo -->
+        <div class="font-semibold text-xl text-white">
+            NutriSense
+        </div>
+
+        <!-- Menu Items -->
+        <ul id="menu" class="hidden md:flex space-x-7 text-white font-medium">
+            <li class="hover:underline cursor-pointer">Home</li>
+            <li class="hover:underline cursor-pointer">History</li>
+            <li class="hover:underline cursor-pointer">Tutorial</li>
+            <li class="hover:underline cursor-pointer">About Us</li>
+        </ul>
+
+        <!-- Login Button -->
+        <div class="hidden md:block">
+            <button class="bg-[#3572EF] hover:bg-[#2959bb] py-2 px-5 text-white font-semibold rounded-full">
+                Login/Register
+            </button>
+        </div>
+
+        <!-- Burger Button (Mobile Only) -->
+        <button
+            id="burger-btn"
+            class="md:hidden flex flex-col justify-center items-center space-y-1 p-3 rounded-md hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-blue-400 z-50"
+        >
+            <span class="block w-6 h-0.5 bg-white transition-transform duration-300"></span>
+            <span class="block w-6 h-0.5 bg-white transition-transform duration-300"></span>
+            <span class="block w-6 h-0.5 bg-white transition-transform duration-300"></span>
+        </button>
+
+        <!-- Mobile Menu -->
+        <div
+            id="mobile-menu"
+            class="absolute top-full left-0 w-full bg-white flex flex-col items-center gap-5 py-5 shadow-md transform scale-y-0 origin-top transition-transform duration-300 rounded-lg md:hidden"
+        >
+            <a href="#" class="hover:text-[#3572EF]">Home</a>
+            <a href="#" class="hover:text-[#3572EF]">History</a>
+            <a href="#" class="hover:text-[#3572EF]">Tutorial</a>
+            <a href="#" class="hover:text-[#3572EF]">About Us</a>
+            <button class="bg-[#3572EF] hover:bg-[#2959bb] py-2 px-5 text-white font-semibold rounded-full">
+                Login/Register
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section
+        class="min-h-[70vh] max-w-7xl mx-auto mt-20 px-5 flex flex-col md:flex-row justify-between items-center"
+    >
+        <div class="text-[#3572EF] text-center">
+            <p class="inline-block border-2 border-[#3572EF] text-sm rounded-full px-5 mb-7">
+                Welcome to NutriSense
+            </p>
+            <h1 class="font-bold text-5xl">
+                <span class="text-black">Your Reliable Partner in</span> Smart Nutrition Analysis
+            </h1>
+            <p class="mt-5 mb-10 text-lg text-black">
+                Analyze your meals instantly and discover their true nutritional value.
+            </p>
+            <div
+                class="inline-block bg-[#3572EF] text-white hover:text-[#050C9C] py-3 font-semibold rounded-full"
+            >
+                <a href="#" class="px-7 py-3 rounded-full">Get Started</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="bg-[#3572EF] text-white px-5 py-16 text-center">
+        <h1 class="text-2xl font-bold">How It Works?</h1>
+        <p class="mt-2 mb-10">Just three steps to start analyze your nutrition automatically.</p>
+
+        <div class="flex flex-col md:flex-row items-center justify-center space-y-5 ">
+            <div class="relative grid h-72 md:h-100 max-w-2xs md:max-w-lg flex-col items-end justify-center overflow-hidden rounded-lg bg-white shadow-black shadow-lg/20">
+                <div class="absolute inset-0 m-0 h-full w-full overflow-hidden rounded-none bg-transparent bg-[url(/frontend/components/images/1.svg)] bg-cover bg-center">
+                    <div class="to-bg-black-10 absolute inset-0 h-full w-full bg-gradient-to-t from-black/80 via-black/50"></div>
+                </div>
+                <div class="relative text-center p-6 px-6 py-14 md:px-12">
+                    <h5 class="mb-2 text-2xl font-semibold tracking-tight">
+                        Upload Your Food Photos
+                    </h5>
+                    <p>
+                        Upload your food photos from your gallery, make sure the lighting is good for the best results.
+                    </p>
+                </div>
+            </div>
+            <div class="relative grid h-72 md:h-100 max-w-2xs md:max-w-lg flex-col items-end justify-center overflow-hidden rounded-lg bg-white shadow-black shadow-lg/20">
+                <div class="absolute inset-0 m-0 h-full w-full overflow-hidden rounded-none bg-transparent bg-[url(/frontend/components/images/3.svg)] bg-cover bg-center">
+                    <div class="to-bg-black-10 absolute inset-0 h-full w-full bg-gradient-to-t from-black/80 via-black/50"></div>
+                </div>
+                <div class="relative text-center p-6 px-6 py-14 md:px-12">
+                    <h5 class="mb-2 text-2xl font-semibold tracking-tight">
+                        Automatic Analysis by AI
+                    </h5>
+                    <p>
+                        Our AI will analyze the image to calculate the nutritional composition of your food.
+                    </p>
+                </div>
+            </div>
+            <div class="relative grid h-72 md:h-100 max-w-2xs md:max-w-lg flex-col items-end justify-center overflow-hidden rounded-lg bg-white shadow-black shadow-lg/20">
+                <div class="absolute inset-0 m-0 h-full w-full overflow-hidden rounded-none bg-transparent bg-[url(/frontend/components/images/2.svg)] bg-cover bg-center">
+                    <div class="to-bg-black-10 absolute inset-0 h-full w-full bg-gradient-to-t from-black/80 via-black/50"></div>
+                </div>
+                <div class="relative text-center p-6 px-6 py-14 md:px-12">
+                    <h5 class="mb-2 text-2xl font-semibold tracking-tight">
+                        See Your Nutrition Summary
+                    </h5>
+                    <p>
+                        Get a summary of the nutritional content of your food so you always know how much nutrition you are getting each day.
+                    </p>
+                </div>
+            </div>
+            
+
+            <!-- <div class="relative max-w-sm rounded-lg overflow-hidden shadow-sm">
+                <img
+                    src="/frontend/components/images/1.svg"
+                    alt="Take photo"
+                    class="absolute inset-0 w-full h-full object-cover"
+                />
+
+                <div class="absolute inset-0 from-black/70 via-black/30 to-transparent"></div>
+
+                <div class="relative p-5 z-10 flex flex-col justify-end h-full">
+                    <h5 class="mb-2 text-2xl font-bold tracking-tight text-white">
+                    Upload Your Food Photos
+                    </h5>
+                    <p class="text-white">
+                    Upload your food photos from your gallery, make sure the lighting is good for the best results.
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm">
+                <img class="rounded-t-lg" src="/frontend/components/images/1.svg" alt="Take photo">               
+                <div class="p-5">
+                    <h5 class="mb-2 text-2xl font-bold tracking-tight text-[#050C9C]">
+                        Upload Your Food Photos
+                    </h5>
+                    <p class="text-black">
+                        Upload your food photos from your gallery, make sure the lighting is good for the best results.
+                    </p>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
